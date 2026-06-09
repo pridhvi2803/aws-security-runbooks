@@ -8,9 +8,17 @@ These templates are intentionally generic. They are designed to help teams struc
 
 - [Incident Response Runbook](runbooks/incident-response.md)
 - [Vulnerability Triage Runbook](runbooks/vulnerability-triage.md)
+- [AWS Infrastructure Maintenance Runbook](runbooks/aws-infrastructure-maintenance.md)
+- [EC2 to ECS Fargate Migration Runbook](runbooks/ec2-to-ecs-fargate-migration.md)
 - [AWS IAM Access Review Checklist](checklists/aws-iam-access-review.md)
 - [CI/CD Security Checklist](checklists/cicd-security-checklist.md)
 - [CloudWatch Alert Triage Checklist](checklists/cloudwatch-alert-triage.md)
+- [Production Change Readiness Checklist](checklists/production-change-readiness.md)
+- [SOC 2 / HIPAA Evidence Checklist](checklists/soc2-hipaa-evidence-checklist.md)
+- [AWS Cost Optimization Checklist](checklists/aws-cost-optimization.md)
+- [Incident RCA Template](templates/incident-rca-template.md)
+- [Security Exception Register](templates/security-exception-register.md)
+- [Public Redaction Policy](docs/public-redaction-policy.md)
 
 ## Principles
 
@@ -30,6 +38,9 @@ These documents are useful as starting points for:
 - AWS access reviews
 - Audit evidence preparation
 - Production readiness checks
+- ECS/Fargate migration planning
+- Infrastructure operations handoffs
+- Cost and disaster recovery reviews
 
 ## Safety Note
 
